@@ -1,0 +1,1 @@
+Inserisci qui `talking.gif` (preferibilmente trasparente) e sostituisci `assets/atlas/placeholder.svg` con `assets/atlas/talking.gif` nel README.md e in preview.html. Puoi usare anche un SVG animato come immagine.
