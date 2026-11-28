@@ -57,23 +57,25 @@
 
 <!-- CONTRIBUTION ARCADE -->
 
-<h2 align="center">🕹️ Contribution Arcade</h2>
+## 👾 Pacman
+<!--- Source: https://github.com/abozanona/pacman-contribution-graph -->
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/acidicoala/acidicoala/output-pacman/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/acidicoala/acidicoala/output-pacman/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/acidicoala/acidicoala/output-pacman/pacman-contribution-graph.svg">
+</picture>
 
-<div align="center">
+## 🐍 Snake
+<!--- Source: https://github.com/Platane/snk -->
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/acidicoala/acidicoala/output-snake/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/acidicoala/acidicoala/output-snake/github-snake.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/acidicoala/acidicoala/output-snake/github-snake.svg">
+</picture>
 
-  <h3>Pac-Man</h3>
-
-  <img width="95%" src="https://raw.githubusercontent.com/Romolo71/Romolo71/output-pacman/pacman-contribution-graph-dark.svg" alt="Pac-Man"/>
-
-  <h3>Snake</h3>
-
-  <img width="95%" src="https://raw.githubusercontent.com/Romolo71/Romolo71/output-snake/github-snake.svg" alt="Snake"/>
-
-  <h3>Space Shooter</h3>
-
-  <img width="95%" src="https://raw.githubusercontent.com/Romolo71/Romolo71/output-shooter/space-shooter.gif" alt="Space Shooter"/>
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A60000,100:0D0D0D&height=120&section=footer" alt="Footer"/>
